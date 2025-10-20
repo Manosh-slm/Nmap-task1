@@ -1,0 +1,1605 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-10-20 18:20 IST
+Stats: 0:00:02 elapsed; 0 hosts completed (0 up), 256 undergoing Ping Scan
+Ping Scan Timing: About 15.23% done; ETC: 18:20 (0:00:11 remaining)
+Stats: 0:03:32 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 50.48% done; ETC: 18:27 (0:03:21 remaining)
+Stats: 0:03:34 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 50.84% done; ETC: 18:27 (0:03:20 remaining)
+Stats: 0:03:35 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 51.10% done; ETC: 18:27 (0:03:19 remaining)
+Stats: 0:03:35 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 51.15% done; ETC: 18:27 (0:03:20 remaining)
+Stats: 0:03:36 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 51.19% done; ETC: 18:27 (0:03:19 remaining)
+Stats: 0:03:36 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 51.25% done; ETC: 18:27 (0:03:19 remaining)
+Stats: 0:05:45 elapsed; 0 hosts completed (64 up), 64 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 78.81% done; ETC: 18:27 (0:01:31 remaining)
+Nmap scan report for 192.165.1.0
+Host is up (0.19s latency).
+All 1000 scanned ports on 192.165.1.0 are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-1.cust.crystone.se (192.165.1.1)
+Host is up (0.38s latency).
+All 1000 scanned ports on static-192-165-1-1.cust.crystone.se (192.165.1.1) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for emv127.derooeinea.com (192.165.1.2)
+Host is up (0.029s latency).
+All 1000 scanned ports on emv127.derooeinea.com (192.165.1.2) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-3.cust.crystone.se (192.165.1.3)
+Host is up (0.19s latency).
+Not shown: 986 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+3306/tcp open     mysql
+
+Nmap scan report for static-192-165-1-4.cust.crystone.se (192.165.1.4)
+Host is up (0.21s latency).
+Not shown: 549 filtered tcp ports (no-response), 448 filtered tcp ports (host-prohibited)
+PORT    STATE  SERVICE
+22/tcp  closed ssh
+80/tcp  open   http
+443/tcp open   https
+
+Nmap scan report for static-192-165-1-5.cust.crystone.se (192.165.1.5)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-6.cust.crystone.se (192.165.1.6)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-7.cust.crystone.se (192.165.1.7)
+Host is up (0.19s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for static-192-165-1-8.cust.crystone.se (192.165.1.8)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-9.cust.crystone.se (192.165.1.9)
+Host is up (0.19s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for emv126.derooeinea.com (192.165.1.10)
+Host is up (0.031s latency).
+All 1000 scanned ports on emv126.derooeinea.com (192.165.1.10) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-11.cust.crystone.se (192.165.1.11)
+Host is up (0.20s latency).
+Not shown: 553 filtered tcp ports (no-response), 433 filtered tcp ports (port-unreach)
+PORT      STATE  SERVICE
+20/tcp    closed ftp-data
+21/tcp    open   ftp
+22/tcp    closed ssh
+53/tcp    open   domain
+80/tcp    open   http
+110/tcp   open   pop3
+143/tcp   open   imap
+443/tcp   open   https
+465/tcp   open   smtps
+587/tcp   open   submission
+993/tcp   open   imaps
+995/tcp   open   pop3s
+2222/tcp  open   EtherNetIP-1
+35500/tcp closed unknown
+
+Nmap scan report for static-192-165-1-12.cust.crystone.se (192.165.1.12)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-12.cust.crystone.se (192.165.1.12) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-13.cust.crystone.se (192.165.1.13)
+Host is up (0.17s latency).
+All 1000 scanned ports on static-192-165-1-13.cust.crystone.se (192.165.1.13) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-14.cust.crystone.se (192.165.1.14)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-15.cust.crystone.se (192.165.1.15)
+Host is up (0.19s latency).
+Not shown: 986 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+3306/tcp open     mysql
+
+Nmap scan report for static-192-165-1-16.cust.crystone.se (192.165.1.16)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-16.cust.crystone.se (192.165.1.16) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-17.cust.crystone.se (192.165.1.17)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-17.cust.crystone.se (192.165.1.17) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for smtp133.TwingeAccourt.com (192.165.1.18)
+Host is up (0.032s latency).
+All 1000 scanned ports on smtp133.TwingeAccourt.com (192.165.1.18) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-19.cust.crystone.se (192.165.1.19)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-20.cust.crystone.se (192.165.1.20)
+Host is up (0.19s latency).
+Not shown: 565 filtered tcp ports (no-response), 432 filtered tcp ports (host-prohibited)
+PORT    STATE  SERVICE
+22/tcp  closed ssh
+80/tcp  open   http
+443/tcp open   https
+
+Nmap scan report for static-192-165-1-21.cust.crystone.se (192.165.1.21)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-22.cust.crystone.se (192.165.1.22)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-23.cust.crystone.se (192.165.1.23)
+Host is up (0.20s latency).
+Not shown: 983 closed tcp ports (reset)
+PORT     STATE    SERVICE
+22/tcp   open     ssh
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+110/tcp  open     pop3
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+995/tcp  open     pop3s
+5666/tcp open     nrpe
+
+Nmap scan report for static-192-165-1-24.cust.crystone.se (192.165.1.24)
+Host is up (0.20s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for static-192-165-1-25.cust.crystone.se (192.165.1.25)
+Host is up (0.19s latency).
+Not shown: 503 filtered tcp ports (no-response), 426 filtered tcp ports (host-prohibited), 59 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+80/tcp   open  http
+110/tcp  open  pop3
+143/tcp  open  imap
+443/tcp  open  https
+465/tcp  open  smtps
+587/tcp  open  submission
+993/tcp  open  imaps
+995/tcp  open  pop3s
+3306/tcp open  mysql
+5666/tcp open  nrpe
+
+Nmap scan report for static-192-165-1-26.cust.crystone.se (192.165.1.26)
+Host is up (0.19s latency).
+Not shown: 930 filtered tcp ports (no-response), 66 closed tcp ports (reset)
+PORT    STATE SERVICE
+21/tcp  open  ftp
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for static-192-165-1-27.cust.crystone.se (192.165.1.27)
+Host is up (0.19s latency).
+Not shown: 991 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+646/tcp  filtered ldp
+8443/tcp open     https-alt
+
+Nmap scan report for mx1.wilkinsonbosco.com (192.165.1.28)
+Host is up (0.029s latency).
+All 1000 scanned ports on mx1.wilkinsonbosco.com (192.165.1.28) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for nzk.bigsburbot.com (192.165.1.29)
+Host is up (0.029s latency).
+All 1000 scanned ports on nzk.bigsburbot.com (192.165.1.29) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-30.cust.crystone.se (192.165.1.30)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-30.cust.crystone.se (192.165.1.30) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-31.cust.crystone.se (192.165.1.31)
+Host is up (0.21s latency).
+All 1000 scanned ports on static-192-165-1-31.cust.crystone.se (192.165.1.31) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-32.cust.crystone.se (192.165.1.32)
+Host is up (0.19s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for static-192-165-1-33.cust.crystone.se (192.165.1.33)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-33.cust.crystone.se (192.165.1.33) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for out30.yourgooddealhunting.com (192.165.1.34)
+Host is up (0.19s latency).
+All 1000 scanned ports on out30.yourgooddealhunting.com (192.165.1.34) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for out50.newdealsbuyer.com (192.165.1.35)
+Host is up (0.19s latency).
+All 1000 scanned ports on out50.newdealsbuyer.com (192.165.1.35) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-36.cust.crystone.se (192.165.1.36)
+Host is up (0.19s latency).
+Not shown: 982 closed tcp ports (reset)
+PORT     STATE    SERVICE
+21/tcp   open     ftp
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+110/tcp  open     pop3
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+995/tcp  open     pop3s
+3306/tcp open     mysql
+5666/tcp open     nrpe
+
+Nmap scan report for static-192-165-1-37.cust.crystone.se (192.165.1.37)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-37.cust.crystone.se (192.165.1.37) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-38.cust.crystone.se (192.165.1.38)
+Host is up (0.028s latency).
+All 1000 scanned ports on static-192-165-1-38.cust.crystone.se (192.165.1.38) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-39.cust.crystone.se (192.165.1.39)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-39.cust.crystone.se (192.165.1.39) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-40.cust.crystone.se (192.165.1.40)
+Host is up (0.18s latency).
+All 1000 scanned ports on static-192-165-1-40.cust.crystone.se (192.165.1.40) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-41.cust.crystone.se (192.165.1.41)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-41.cust.crystone.se (192.165.1.41) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-42.cust.crystone.se (192.165.1.42)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-42.cust.crystone.se (192.165.1.42) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-43.cust.crystone.se (192.165.1.43)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-43.cust.crystone.se (192.165.1.43) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-44.cust.crystone.se (192.165.1.44)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-44.cust.crystone.se (192.165.1.44) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-45.cust.crystone.se (192.165.1.45)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-45.cust.crystone.se (192.165.1.45) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-46.cust.crystone.se (192.165.1.46)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-46.cust.crystone.se (192.165.1.46) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-47.cust.crystone.se (192.165.1.47)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-47.cust.crystone.se (192.165.1.47) are in ignored states.
+Not shown: 994 filtered tcp ports (host-unreach), 6 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-48.cust.crystone.se (192.165.1.48)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-48.cust.crystone.se (192.165.1.48) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-49.cust.crystone.se (192.165.1.49)
+Host is up (0.18s latency).
+All 1000 scanned ports on static-192-165-1-49.cust.crystone.se (192.165.1.49) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-50.cust.crystone.se (192.165.1.50)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-50.cust.crystone.se (192.165.1.50) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-51.cust.crystone.se (192.165.1.51)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-51.cust.crystone.se (192.165.1.51) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-52.cust.crystone.se (192.165.1.52)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-52.cust.crystone.se (192.165.1.52) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-53.cust.crystone.se (192.165.1.53)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-53.cust.crystone.se (192.165.1.53) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-54.cust.crystone.se (192.165.1.54)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-54.cust.crystone.se (192.165.1.54) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-55.cust.crystone.se (192.165.1.55)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-55.cust.crystone.se (192.165.1.55) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-56.cust.crystone.se (192.165.1.56)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-56.cust.crystone.se (192.165.1.56) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-57.cust.crystone.se (192.165.1.57)
+Host is up (0.19s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+80/tcp  open  http
+443/tcp open  https
+
+Nmap scan report for emv128.derooeinea.com (192.165.1.58)
+Host is up (0.032s latency).
+All 1000 scanned ports on emv128.derooeinea.com (192.165.1.58) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.165.1.59
+Host is up (0.18s latency).
+All 1000 scanned ports on 192.165.1.59 are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-60.cust.crystone.se (192.165.1.60)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-60.cust.crystone.se (192.165.1.60) are in ignored states.
+Not shown: 994 filtered tcp ports (host-unreach), 6 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-61.cust.crystone.se (192.165.1.61)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-61.cust.crystone.se (192.165.1.61) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for smtp427.Storeroom-Headgear.com (192.165.1.62)
+Host is up (0.029s latency).
+All 1000 scanned ports on smtp427.Storeroom-Headgear.com (192.165.1.62) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-63.cust.crystone.se (192.165.1.63)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-63.cust.crystone.se (192.165.1.63) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-64.cust.crystone.se (192.165.1.64)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-64.cust.crystone.se (192.165.1.64) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-65.cust.crystone.se (192.165.1.65)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-65.cust.crystone.se (192.165.1.65) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-66.cust.crystone.se (192.165.1.66)
+Host is up (0.20s latency).
+Not shown: 982 closed tcp ports (reset)
+PORT     STATE    SERVICE
+21/tcp   open     ftp
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+110/tcp  open     pop3
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+995/tcp  open     pop3s
+3306/tcp open     mysql
+5666/tcp open     nrpe
+
+Nmap scan report for static-192-165-1-67.cust.crystone.se (192.165.1.67)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-67.cust.crystone.se (192.165.1.67) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-68.cust.crystone.se (192.165.1.68)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-68.cust.crystone.se (192.165.1.68) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-69.cust.crystone.se (192.165.1.69)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-69.cust.crystone.se (192.165.1.69) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-70.cust.crystone.se (192.165.1.70)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-70.cust.crystone.se (192.165.1.70) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-71.cust.crystone.se (192.165.1.71)
+Host is up (0.19s latency).
+Not shown: 986 closed tcp ports (reset)
+PORT     STATE    SERVICE
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+3306/tcp open     mysql
+
+Nmap scan report for static-192-165-1-72.cust.crystone.se (192.165.1.72)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-72.cust.crystone.se (192.165.1.72) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-73.cust.crystone.se (192.165.1.73)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-73.cust.crystone.se (192.165.1.73) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-74.cust.crystone.se (192.165.1.74)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-74.cust.crystone.se (192.165.1.74) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-75.cust.crystone.se (192.165.1.75)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-75.cust.crystone.se (192.165.1.75) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-76.cust.crystone.se (192.165.1.76)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-76.cust.crystone.se (192.165.1.76) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-77.cust.crystone.se (192.165.1.77)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-77.cust.crystone.se (192.165.1.77) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-78.cust.crystone.se (192.165.1.78)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-78.cust.crystone.se (192.165.1.78) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-79.cust.crystone.se (192.165.1.79)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-79.cust.crystone.se (192.165.1.79) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-80.cust.crystone.se (192.165.1.80)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-80.cust.crystone.se (192.165.1.80) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-81.cust.crystone.se (192.165.1.81)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-81.cust.crystone.se (192.165.1.81) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-82.cust.crystone.se (192.165.1.82)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-82.cust.crystone.se (192.165.1.82) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-83.cust.crystone.se (192.165.1.83)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-83.cust.crystone.se (192.165.1.83) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-84.cust.crystone.se (192.165.1.84)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-84.cust.crystone.se (192.165.1.84) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-85.cust.crystone.se (192.165.1.85)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-85.cust.crystone.se (192.165.1.85) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for imarketclickdirect7.com (192.165.1.86)
+Host is up (0.19s latency).
+All 1000 scanned ports on imarketclickdirect7.com (192.165.1.86) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-87.cust.crystone.se (192.165.1.87)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-87.cust.crystone.se (192.165.1.87) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-88.cust.crystone.se (192.165.1.88)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-88.cust.crystone.se (192.165.1.88) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-89.cust.crystone.se (192.165.1.89)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-89.cust.crystone.se (192.165.1.89) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-90.cust.crystone.se (192.165.1.90)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-90.cust.crystone.se (192.165.1.90) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-91.cust.crystone.se (192.165.1.91)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-91.cust.crystone.se (192.165.1.91) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-92.cust.crystone.se (192.165.1.92)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-92.cust.crystone.se (192.165.1.92) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-93.cust.crystone.se (192.165.1.93)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-93.cust.crystone.se (192.165.1.93) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-94.cust.crystone.se (192.165.1.94)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-94.cust.crystone.se (192.165.1.94) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-95.cust.crystone.se (192.165.1.95)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-95.cust.crystone.se (192.165.1.95) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-96.cust.crystone.se (192.165.1.96)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-96.cust.crystone.se (192.165.1.96) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-97.cust.crystone.se (192.165.1.97)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-97.cust.crystone.se (192.165.1.97) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-98.cust.crystone.se (192.165.1.98)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-98.cust.crystone.se (192.165.1.98) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-99.cust.crystone.se (192.165.1.99)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-99.cust.crystone.se (192.165.1.99) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-100.cust.crystone.se (192.165.1.100)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-100.cust.crystone.se (192.165.1.100) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for emv3.veryangrynick.com (192.165.1.101)
+Host is up (0.20s latency).
+All 1000 scanned ports on emv3.veryangrynick.com (192.165.1.101) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-102.cust.crystone.se (192.165.1.102)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-102.cust.crystone.se (192.165.1.102) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-103.cust.crystone.se (192.165.1.103)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-103.cust.crystone.se (192.165.1.103) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-104.cust.crystone.se (192.165.1.104)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-104.cust.crystone.se (192.165.1.104) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-105.cust.crystone.se (192.165.1.105)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-105.cust.crystone.se (192.165.1.105) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-106.cust.crystone.se (192.165.1.106)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-106.cust.crystone.se (192.165.1.106) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-107.cust.crystone.se (192.165.1.107)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-107.cust.crystone.se (192.165.1.107) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-108.cust.crystone.se (192.165.1.108)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-108.cust.crystone.se (192.165.1.108) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-109.cust.crystone.se (192.165.1.109)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-109.cust.crystone.se (192.165.1.109) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-110.cust.crystone.se (192.165.1.110)
+Host is up (0.19s latency).
+Not shown: 813 filtered tcp ports (no-response), 173 filtered tcp ports (port-unreach)
+PORT      STATE  SERVICE
+20/tcp    closed ftp-data
+21/tcp    open   ftp
+22/tcp    closed ssh
+53/tcp    open   domain
+80/tcp    open   http
+110/tcp   open   pop3
+143/tcp   open   imap
+443/tcp   open   https
+465/tcp   open   smtps
+587/tcp   open   submission
+993/tcp   open   imaps
+995/tcp   open   pop3s
+2222/tcp  open   EtherNetIP-1
+35500/tcp closed unknown
+
+Nmap scan report for static-192-165-1-111.cust.crystone.se (192.165.1.111)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-111.cust.crystone.se (192.165.1.111) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-112.cust.crystone.se (192.165.1.112)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-112.cust.crystone.se (192.165.1.112) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-113.cust.crystone.se (192.165.1.113)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-113.cust.crystone.se (192.165.1.113) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-114.cust.crystone.se (192.165.1.114)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-114.cust.crystone.se (192.165.1.114) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-115.cust.crystone.se (192.165.1.115)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-115.cust.crystone.se (192.165.1.115) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-116.cust.crystone.se (192.165.1.116)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-116.cust.crystone.se (192.165.1.116) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-117.cust.crystone.se (192.165.1.117)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-117.cust.crystone.se (192.165.1.117) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-118.cust.crystone.se (192.165.1.118)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-118.cust.crystone.se (192.165.1.118) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-119.cust.crystone.se (192.165.1.119)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-119.cust.crystone.se (192.165.1.119) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-120.cust.crystone.se (192.165.1.120)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-120.cust.crystone.se (192.165.1.120) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-121.cust.crystone.se (192.165.1.121)
+Host is up (0.19s latency).
+Not shown: 982 closed tcp ports (reset)
+PORT     STATE    SERVICE
+21/tcp   open     ftp
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+110/tcp  open     pop3
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+995/tcp  open     pop3s
+3306/tcp open     mysql
+5666/tcp open     nrpe
+
+Nmap scan report for static-192-165-1-122.cust.crystone.se (192.165.1.122)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-122.cust.crystone.se (192.165.1.122) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for smtp428.Storeroom-Headgear.com (192.165.1.123)
+Host is up (0.030s latency).
+All 1000 scanned ports on smtp428.Storeroom-Headgear.com (192.165.1.123) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-124.cust.crystone.se (192.165.1.124)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-124.cust.crystone.se (192.165.1.124) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-125.cust.crystone.se (192.165.1.125)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-125.cust.crystone.se (192.165.1.125) are in ignored states.
+Not shown: 969 filtered tcp ports (host-unreach), 31 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-126.cust.crystone.se (192.165.1.126)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-126.cust.crystone.se (192.165.1.126) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-127.cust.crystone.se (192.165.1.127)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-127.cust.crystone.se (192.165.1.127) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-128.cust.crystone.se (192.165.1.128)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-128.cust.crystone.se (192.165.1.128) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-129.cust.crystone.se (192.165.1.129)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-129.cust.crystone.se (192.165.1.129) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-130.cust.crystone.se (192.165.1.130)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-130.cust.crystone.se (192.165.1.130) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-131.cust.crystone.se (192.165.1.131)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-131.cust.crystone.se (192.165.1.131) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-132.cust.crystone.se (192.165.1.132)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-132.cust.crystone.se (192.165.1.132) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-133.cust.crystone.se (192.165.1.133)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-133.cust.crystone.se (192.165.1.133) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-134.cust.crystone.se (192.165.1.134)
+Host is up (0.19s latency).
+Not shown: 919 filtered tcp ports (no-response), 67 filtered tcp ports (port-unreach)
+PORT      STATE  SERVICE
+20/tcp    closed ftp-data
+21/tcp    open   ftp
+22/tcp    closed ssh
+53/tcp    open   domain
+80/tcp    open   http
+110/tcp   open   pop3
+143/tcp   open   imap
+443/tcp   open   https
+465/tcp   open   smtps
+587/tcp   open   submission
+993/tcp   open   imaps
+995/tcp   open   pop3s
+2222/tcp  open   EtherNetIP-1
+35500/tcp closed unknown
+
+Nmap scan report for static-192-165-1-135.cust.crystone.se (192.165.1.135)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-135.cust.crystone.se (192.165.1.135) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-136.cust.crystone.se (192.165.1.136)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-136.cust.crystone.se (192.165.1.136) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-137.cust.crystone.se (192.165.1.137)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-137.cust.crystone.se (192.165.1.137) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-138.cust.crystone.se (192.165.1.138)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-138.cust.crystone.se (192.165.1.138) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-139.cust.crystone.se (192.165.1.139)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-139.cust.crystone.se (192.165.1.139) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-140.cust.crystone.se (192.165.1.140)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-140.cust.crystone.se (192.165.1.140) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-141.cust.crystone.se (192.165.1.141)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-141.cust.crystone.se (192.165.1.141) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-142.cust.crystone.se (192.165.1.142)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-142.cust.crystone.se (192.165.1.142) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-143.cust.crystone.se (192.165.1.143)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-143.cust.crystone.se (192.165.1.143) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for 192.165.1.144 (192.165.1.144)
+Host is up (0.19s latency).
+All 1000 scanned ports on 192.165.1.144 (192.165.1.144) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-145.cust.crystone.se (192.165.1.145)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-145.cust.crystone.se (192.165.1.145) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-146.cust.crystone.se (192.165.1.146)
+Host is up (0.20s latency).
+Not shown: 903 filtered tcp ports (no-response), 83 filtered tcp ports (port-unreach)
+PORT      STATE  SERVICE
+20/tcp    closed ftp-data
+21/tcp    open   ftp
+22/tcp    closed ssh
+53/tcp    open   domain
+80/tcp    open   http
+110/tcp   open   pop3
+143/tcp   open   imap
+443/tcp   open   https
+465/tcp   open   smtps
+587/tcp   open   submission
+993/tcp   open   imaps
+995/tcp   open   pop3s
+2222/tcp  open   EtherNetIP-1
+35500/tcp closed unknown
+
+Nmap scan report for static-192-165-1-147.cust.crystone.se (192.165.1.147)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-147.cust.crystone.se (192.165.1.147) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-148.cust.crystone.se (192.165.1.148)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-148.cust.crystone.se (192.165.1.148) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-149.cust.crystone.se (192.165.1.149)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-149.cust.crystone.se (192.165.1.149) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-150.cust.crystone.se (192.165.1.150)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-150.cust.crystone.se (192.165.1.150) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-151.cust.crystone.se (192.165.1.151)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-151.cust.crystone.se (192.165.1.151) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-152.cust.crystone.se (192.165.1.152)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-152.cust.crystone.se (192.165.1.152) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-153.cust.crystone.se (192.165.1.153)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-153.cust.crystone.se (192.165.1.153) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-154.cust.crystone.se (192.165.1.154)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-154.cust.crystone.se (192.165.1.154) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-155.cust.crystone.se (192.165.1.155)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-155.cust.crystone.se (192.165.1.155) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-156.cust.crystone.se (192.165.1.156)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-156.cust.crystone.se (192.165.1.156) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-157.cust.crystone.se (192.165.1.157)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-157.cust.crystone.se (192.165.1.157) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-158.cust.crystone.se (192.165.1.158)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-158.cust.crystone.se (192.165.1.158) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-159.cust.crystone.se (192.165.1.159)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-159.cust.crystone.se (192.165.1.159) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-160.cust.crystone.se (192.165.1.160)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-160.cust.crystone.se (192.165.1.160) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-161.cust.crystone.se (192.165.1.161)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-161.cust.crystone.se (192.165.1.161) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-162.cust.crystone.se (192.165.1.162)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-162.cust.crystone.se (192.165.1.162) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-163.cust.crystone.se (192.165.1.163)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-163.cust.crystone.se (192.165.1.163) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-164.cust.crystone.se (192.165.1.164)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-164.cust.crystone.se (192.165.1.164) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-165.cust.crystone.se (192.165.1.165)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-165.cust.crystone.se (192.165.1.165) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-166.cust.crystone.se (192.165.1.166)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-166.cust.crystone.se (192.165.1.166) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-167.cust.crystone.se (192.165.1.167)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-167.cust.crystone.se (192.165.1.167) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-168.cust.crystone.se (192.165.1.168)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-168.cust.crystone.se (192.165.1.168) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-169.cust.crystone.se (192.165.1.169)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-169.cust.crystone.se (192.165.1.169) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-170.cust.crystone.se (192.165.1.170)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-170.cust.crystone.se (192.165.1.170) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-171.cust.crystone.se (192.165.1.171)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-171.cust.crystone.se (192.165.1.171) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-172.cust.crystone.se (192.165.1.172)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-172.cust.crystone.se (192.165.1.172) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-173.cust.crystone.se (192.165.1.173)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-173.cust.crystone.se (192.165.1.173) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-174.cust.crystone.se (192.165.1.174)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-174.cust.crystone.se (192.165.1.174) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-175.cust.crystone.se (192.165.1.175)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-175.cust.crystone.se (192.165.1.175) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-176.cust.crystone.se (192.165.1.176)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-176.cust.crystone.se (192.165.1.176) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-177.cust.crystone.se (192.165.1.177)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-177.cust.crystone.se (192.165.1.177) are in ignored states.
+Not shown: 986 filtered tcp ports (host-unreach), 14 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-178.cust.crystone.se (192.165.1.178)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-178.cust.crystone.se (192.165.1.178) are in ignored states.
+Not shown: 988 filtered tcp ports (host-unreach), 12 filtered tcp ports (no-response)
+
+Nmap scan report for emv56.degeans.com (192.165.1.179)
+Host is up (0.031s latency).
+All 1000 scanned ports on emv56.degeans.com (192.165.1.179) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for emv3.donrabbit.com (192.165.1.180)
+Host is up (0.19s latency).
+All 1000 scanned ports on emv3.donrabbit.com (192.165.1.180) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-181.cust.crystone.se (192.165.1.181)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-181.cust.crystone.se (192.165.1.181) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-182.cust.crystone.se (192.165.1.182)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-182.cust.crystone.se (192.165.1.182) are in ignored states.
+Not shown: 982 filtered tcp ports (host-unreach), 18 filtered tcp ports (no-response)
+
+Nmap scan report for smtp134.TwingeAccourt.com (192.165.1.183)
+Host is up (0.031s latency).
+All 1000 scanned ports on smtp134.TwingeAccourt.com (192.165.1.183) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-184.cust.crystone.se (192.165.1.184)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-184.cust.crystone.se (192.165.1.184) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-185.cust.crystone.se (192.165.1.185)
+Host is up (0.19s latency).
+Not shown: 983 closed tcp ports (reset)
+PORT     STATE    SERVICE
+22/tcp   open     ssh
+25/tcp   filtered smtp
+53/tcp   open     domain
+80/tcp   open     http
+110/tcp  open     pop3
+111/tcp  open     rpcbind
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+143/tcp  open     imap
+443/tcp  open     https
+445/tcp  filtered microsoft-ds
+465/tcp  open     smtps
+587/tcp  open     submission
+646/tcp  filtered ldp
+993/tcp  open     imaps
+995/tcp  open     pop3s
+5666/tcp open     nrpe
+
+Nmap scan report for dk.nutzwerk.com (192.165.1.186)
+Host is up (0.19s latency).
+All 1000 scanned ports on dk.nutzwerk.com (192.165.1.186) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-187.cust.crystone.se (192.165.1.187)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-187.cust.crystone.se (192.165.1.187) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-188.cust.crystone.se (192.165.1.188)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-188.cust.crystone.se (192.165.1.188) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-189.cust.crystone.se (192.165.1.189)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-189.cust.crystone.se (192.165.1.189) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-190.cust.crystone.se (192.165.1.190)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-190.cust.crystone.se (192.165.1.190) are in ignored states.
+Not shown: 980 filtered tcp ports (host-unreach), 20 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-191.cust.crystone.se (192.165.1.191)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-191.cust.crystone.se (192.165.1.191) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-192.cust.crystone.se (192.165.1.192)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-192.cust.crystone.se (192.165.1.192) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-193.cust.crystone.se (192.165.1.193)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-193.cust.crystone.se (192.165.1.193) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-194.cust.crystone.se (192.165.1.194)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-194.cust.crystone.se (192.165.1.194) are in ignored states.
+Not shown: 981 filtered tcp ports (host-unreach), 19 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-195.cust.crystone.se (192.165.1.195)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-195.cust.crystone.se (192.165.1.195) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for smtp148.suitablelogistics.com (192.165.1.196)
+Host is up (0.20s latency).
+All 1000 scanned ports on smtp148.suitablelogistics.com (192.165.1.196) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-197.cust.crystone.se (192.165.1.197)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-197.cust.crystone.se (192.165.1.197) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-198.cust.crystone.se (192.165.1.198)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-198.cust.crystone.se (192.165.1.198) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-199.cust.crystone.se (192.165.1.199)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-199.cust.crystone.se (192.165.1.199) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-200.cust.crystone.se (192.165.1.200)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-200.cust.crystone.se (192.165.1.200) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-201.cust.crystone.se (192.165.1.201)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-201.cust.crystone.se (192.165.1.201) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-202.cust.crystone.se (192.165.1.202)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-202.cust.crystone.se (192.165.1.202) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-203.cust.crystone.se (192.165.1.203)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-203.cust.crystone.se (192.165.1.203) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-204.cust.crystone.se (192.165.1.204)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-204.cust.crystone.se (192.165.1.204) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-205.cust.crystone.se (192.165.1.205)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-205.cust.crystone.se (192.165.1.205) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for emv8.polemicsation.com (192.165.1.206)
+Host is up (0.20s latency).
+All 1000 scanned ports on emv8.polemicsation.com (192.165.1.206) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for emv57.degeans.com (192.165.1.207)
+Host is up (0.031s latency).
+All 1000 scanned ports on emv57.degeans.com (192.165.1.207) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for emv230.degeans.com (192.165.1.208)
+Host is up (0.030s latency).
+All 1000 scanned ports on emv230.degeans.com (192.165.1.208) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-209.cust.crystone.se (192.165.1.209)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-209.cust.crystone.se (192.165.1.209) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-210.cust.crystone.se (192.165.1.210)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-210.cust.crystone.se (192.165.1.210) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-211.cust.crystone.se (192.165.1.211)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-211.cust.crystone.se (192.165.1.211) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-212.cust.crystone.se (192.165.1.212)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-212.cust.crystone.se (192.165.1.212) are in ignored states.
+Not shown: 989 filtered tcp ports (host-unreach), 11 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-213.cust.crystone.se (192.165.1.213)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-213.cust.crystone.se (192.165.1.213) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-214.cust.crystone.se (192.165.1.214)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-214.cust.crystone.se (192.165.1.214) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-215.cust.crystone.se (192.165.1.215)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-215.cust.crystone.se (192.165.1.215) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-216.cust.crystone.se (192.165.1.216)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-216.cust.crystone.se (192.165.1.216) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-217.cust.crystone.se (192.165.1.217)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-217.cust.crystone.se (192.165.1.217) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-218.cust.crystone.se (192.165.1.218)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-218.cust.crystone.se (192.165.1.218) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-219.cust.crystone.se (192.165.1.219)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-219.cust.crystone.se (192.165.1.219) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-220.cust.crystone.se (192.165.1.220)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-220.cust.crystone.se (192.165.1.220) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-221.cust.crystone.se (192.165.1.221)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-221.cust.crystone.se (192.165.1.221) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-222.cust.crystone.se (192.165.1.222)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-222.cust.crystone.se (192.165.1.222) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-223.cust.crystone.se (192.165.1.223)
+Host is up (0.051s latency).
+Not shown: 993 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+20/tcp   closed ftp-data
+21/tcp   closed ftp
+22/tcp   open   ssh
+53/tcp   open   domain
+80/tcp   open   http
+443/tcp  open   https
+8443/tcp closed https-alt
+
+Nmap scan report for static-192-165-1-224.cust.crystone.se (192.165.1.224)
+Host is up (0.19s latency).
+Not shown: 919 filtered tcp ports (no-response), 78 filtered tcp ports (host-prohibited)
+PORT    STATE  SERVICE
+22/tcp  closed ssh
+80/tcp  open   http
+443/tcp open   https
+
+Nmap scan report for static-192-165-1-225.cust.crystone.se (192.165.1.225)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-225.cust.crystone.se (192.165.1.225) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-226.cust.crystone.se (192.165.1.226)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-226.cust.crystone.se (192.165.1.226) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-227.cust.crystone.se (192.165.1.227)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-227.cust.crystone.se (192.165.1.227) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-228.cust.crystone.se (192.165.1.228)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-228.cust.crystone.se (192.165.1.228) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-229.cust.crystone.se (192.165.1.229)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-229.cust.crystone.se (192.165.1.229) are in ignored states.
+Not shown: 984 filtered tcp ports (host-unreach), 16 filtered tcp ports (no-response)
+
+Nmap scan report for smtp2.TwingeAccourt.com (192.165.1.230)
+Host is up (0.030s latency).
+All 1000 scanned ports on smtp2.TwingeAccourt.com (192.165.1.230) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-231.cust.crystone.se (192.165.1.231)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-231.cust.crystone.se (192.165.1.231) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-232.cust.crystone.se (192.165.1.232)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-232.cust.crystone.se (192.165.1.232) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-233.cust.crystone.se (192.165.1.233)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-233.cust.crystone.se (192.165.1.233) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-234.cust.crystone.se (192.165.1.234)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-234.cust.crystone.se (192.165.1.234) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-235.cust.crystone.se (192.165.1.235)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-235.cust.crystone.se (192.165.1.235) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-236.cust.crystone.se (192.165.1.236)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-236.cust.crystone.se (192.165.1.236) are in ignored states.
+Not shown: 982 filtered tcp ports (host-unreach), 18 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-237.cust.crystone.se (192.165.1.237)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-237.cust.crystone.se (192.165.1.237) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for emv89.unaugineas.com (192.165.1.238)
+Host is up (0.028s latency).
+All 1000 scanned ports on emv89.unaugineas.com (192.165.1.238) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-239.cust.crystone.se (192.165.1.239)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-239.cust.crystone.se (192.165.1.239) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-240.cust.crystone.se (192.165.1.240)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-240.cust.crystone.se (192.165.1.240) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-241.cust.crystone.se (192.165.1.241)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-241.cust.crystone.se (192.165.1.241) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-242.cust.crystone.se (192.165.1.242)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-242.cust.crystone.se (192.165.1.242) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-243.cust.crystone.se (192.165.1.243)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-243.cust.crystone.se (192.165.1.243) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-244.cust.crystone.se (192.165.1.244)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-244.cust.crystone.se (192.165.1.244) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for emv90.unaugineas.com (192.165.1.245)
+Host is up (0.031s latency).
+All 1000 scanned ports on emv90.unaugineas.com (192.165.1.245) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-246.cust.crystone.se (192.165.1.246)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-246.cust.crystone.se (192.165.1.246) are in ignored states.
+Not shown: 994 filtered tcp ports (host-unreach), 6 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-247.cust.crystone.se (192.165.1.247)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-247.cust.crystone.se (192.165.1.247) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-248.cust.crystone.se (192.165.1.248)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-248.cust.crystone.se (192.165.1.248) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-249.cust.crystone.se (192.165.1.249)
+Host is up (0.20s latency).
+All 1000 scanned ports on static-192-165-1-249.cust.crystone.se (192.165.1.249) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-250.cust.crystone.se (192.165.1.250)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-250.cust.crystone.se (192.165.1.250) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for emv91.unaugineas.com (192.165.1.251)
+Host is up (0.032s latency).
+All 1000 scanned ports on emv91.unaugineas.com (192.165.1.251) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-252.cust.crystone.se (192.165.1.252)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-252.cust.crystone.se (192.165.1.252) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for static-192-165-1-253.cust.crystone.se (192.165.1.253)
+Host is up (0.19s latency).
+All 1000 scanned ports on static-192-165-1-253.cust.crystone.se (192.165.1.253) are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap scan report for smtp3.TwingeAccourt.com (192.165.1.254)
+Host is up (0.028s latency).
+All 1000 scanned ports on smtp3.TwingeAccourt.com (192.165.1.254) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap scan report for 192.165.1.255
+Host is up (0.20s latency).
+All 1000 scanned ports on 192.165.1.255 are in ignored states.
+Not shown: 995 filtered tcp ports (host-unreach), 5 filtered tcp ports (no-response)
+
+Nmap done: 256 IP addresses (256 hosts up) scanned in 851.70 seconds
